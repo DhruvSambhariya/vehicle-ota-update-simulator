@@ -1,0 +1,6 @@
+{
+ "latest_version": "2.0",
+ "firmware_file": "firmware_v2.bin",
+ "checksum": "dummychecksum123",
+ "release_notes": "Improved battery optimization and braking stability"
+}
